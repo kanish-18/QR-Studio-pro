@@ -153,6 +153,6 @@ st.markdown('</div>', unsafe_allow_html=True)
 # 6. Pulsing Professional Footer
 st.markdown(f"""
     <div class='footer-text'>
-        © 2026 | Built by <b>Kanish</b> | AI & ML Trainee @ App Innovation Technologies
+        © 2026 | Built by <b>KANISH</b> | AI & ML Trainee @ App Innovation Technologies
     </div>
 """, unsafe_allow_html=True)
